@@ -38,4 +38,5 @@ The project uses a linked list to store and process the digits of large numbers.
 ## Compilation
 
 -> gcc *.c
+
 -> ./a.out operand operator operand
